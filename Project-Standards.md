@@ -1,13 +1,3 @@
-### Testing
-Every developer is responsible for writing tests for the code they implement. For example, the developer who writes a model class should write the unit tests required to test every Get and Set method inside of that class; as well as any business logic methods the class implements. By making sure that all classes have Unit tests we can ensure our code has a great code coverage. This is especially important and useful when implementing Continuous Integration as it allows us to identify breaking changes before they are pulled into our development branch.
-
-There are however additional testing Tasks that need to be complete outside of the initial Unit tests per class which you can see below:
-| Task        | Description | Assigned To |
-| ----------- | ----------- | ----------- |
-| Standard Unit Tests       | All methods must have a corresponding unit test. Creators of the method are responsible for the creation of the unit tests for that method.        | Everyone       |
-| Develop Test Plan        | Develop a test plan for the entire scope of the work, including edge cases.        | Kain Peacock        |
-| Carry Out Test Plan        | Carry out all the tests detailed within the Test Plan and document the results.        | Lewis Holmes        |
-
 ## Coding Standard
 Due to the fact there are 4 developers working on one project our code could look very different if we don't implement a standard for elements of the code such as class naming conventions and variable naming conventions.
 
