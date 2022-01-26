@@ -1,5 +1,9 @@
 Welcome to the com617group10 wiki!
 
+## Project Information
+
+SnowCore
+
 Contributors to the project:
 
 * [Lewis Holmes](https://github.com/lewis-holmes-98)
