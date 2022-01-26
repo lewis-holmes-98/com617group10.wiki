@@ -44,7 +44,7 @@ Our adapted GitHub Strategy workflow for features/fixes can be seen below:
 
 ### Ci Pipeline
 
-In order to assist with the testing of new code an automated workflow has been setup using GitHub Actions in order to automatically build the code with Maven which in turn automatically runs all unit tests in from the codebase. This is why it is important for us in order to write tests as we write our code so we can identify any issues in the codebase as they arise before their associated pull request is even merged.  
+In order to assist with the testing of new code an automated workflow has been setup using GitHub Actions in order to automatically build the code using Heroku. This is why it is important for us in order to write tests as we write our code so we can identify any issues in the codebase as they arise before their associated pull request is even merged.  
 
 The workflow is setup in order to execute on code pushes to all branches as well as any pull requests to dev or master. The benefits of this CI (Continuous Integration) are:
 - All Code is validated that it can build before it is merged into our main working branch (dev) and our production branch (master). This means that no code with syntaxial errors should ever enter our working branch. This means that developers should never have to spend time debugging another developer’s code just so they can test their own code.
