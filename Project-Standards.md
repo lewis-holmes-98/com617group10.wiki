@@ -1,15 +1,14 @@
 ## Coding Standard
 Due to the fact there are 4 developers working on one project our code could look very different if we don't implement a standard for elements of the code such as class naming conventions and variable naming conventions.
 
-We compared both the [Oracle Java Naming Conventions][oracle-naming] and the [Google Java Naming Conventions here][google-naming] and decided due to many reasons that we'd implement the Google conventions in our code. One of the first reasons was due to the fact that the [Oracle Conventions][oracle-naming] are now for "Archive Purposes Only" and were last updated in April 1999. This is compared to Google's Java Naming Convention which was last updated May 2018 as seen by the `f9347e1` commit in their [styleguide][google-naming-github] repository. The other reasons we decided upon the Google style guide was due to the ease of which each standard could be understood. You can see below a simplified wording of this naming convention which the team have agreed to follow.
+EDIT
 
+We are going to implement the Google conventions in our code. One of the first reasons was due to the fact that the [Oracle Conventions][oracle-naming] are now for "Archive Purposes Only" and were last updated in April 1999. This is compared to Google's Java Naming Convention which was last updated May 2018 as seen by the `f9347e1` commit in their [styleguide][google-naming-github] repository. The other reasons we decided upon the Google style guide was due to the ease of which each standard could be understood. You can see below a simplified wording of this naming convention which the team have agreed to follow.
+
+EDIT
 
 | Type        | Rule      | Examples    |
 | ----------- | ----------- | ----------- |
-| Packages        | Package names are all lowercase, with consecutive words simply concatenated together (no underscores)        | `com.example.deepspace` not `com.example.deepSpace` or `com.example.deep_space`        |
-| Class Names        | Class names are written in UpperCamelCase.       | `Character` or `ImmutableList`      |
-| Class Names        | Class names are typically nouns or noun phrases      | |
-| Test Classes        | Named starting with the name of the class they are testing, and ending with Test      | `HashTest` or `HashIntegrationTest`      |
 | Method Names        | Method names are written in lowerCamelCase.        | `sendMessage` or `stop`      |
 | Method Names        | Method names are typically verbs or verb phrases.       | |
 | Constant Names        | Constant names use CONSTANT_CASE: all uppercase letters, with each word separated from the next by a single underscore        | `NAMES` or   `EMPTY_ARRAY`   |
