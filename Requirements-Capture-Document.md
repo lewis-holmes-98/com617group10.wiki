@@ -22,6 +22,7 @@
 
 
 ### Anons
+Ability to create account
 Should view accounts of other users who have favourited a resort
 
 ### Users
@@ -47,6 +48,7 @@ Be able to close their account (GDPR)
 - Picture
 
 * Add a new resort
+* Sign up / Login / Logout Page
 
 
 ### Data / API
@@ -54,10 +56,16 @@ Be able to close their account (GDPR)
 * Get three years of weather (did it snow?) and store.
   - Update 00:00 UTC+0 most recent day. Delete oldest day
 * Get detailed 6 weeks historical data (Temp, UV)
+* Check for unique emails
+* Password requirement 
 
 
 
-## Requirements 
+## Non Functional Requirements
+
+Get data within 1 second 
+User serverless infrastructure
+Create a PWA
 
 
 
