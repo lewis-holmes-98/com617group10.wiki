@@ -30,7 +30,7 @@ Should have all abilities of anonymous users
 Users should have the ability to favourite/unfavourite resorts
 Be able to modify their own account data (username, password, email, name, picture)
 Be able to close their account (GDPR)
-
+Be able opt out of receiving emails 
 
 
 ### App
@@ -59,7 +59,7 @@ Be able to close their account (GDPR)
   - Update 00:00 UTC+0 most recent day. Delete oldest day
 * Get detailed 6 weeks historical data (Temp, UV)
 * Check for unique emails
-* Password requirement 
+* Password requirement
 
 
 
@@ -68,6 +68,7 @@ Be able to close their account (GDPR)
 Get data within 1 second 
 User serverless infrastructure
 Create a PWA
+Tailwind CSS
 
 
 
