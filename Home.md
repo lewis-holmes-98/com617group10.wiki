@@ -10,4 +10,5 @@ Contributors to the project:
 * [Kain Peacock](https://github.com/kvpeacock)
 * [Will Tumber](https://github.com/wtumber)
 * [Oscar Shue](https://github.com/oscarshue)
+* [Ryan Crooks](https://github.com/RyanC2000)
 
