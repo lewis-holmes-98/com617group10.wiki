@@ -2,14 +2,62 @@
 
 ### Technology used
 
-JavaScript
-React
-ExpressJS
-Axios
-NodeJS
-MongoDB
-Atlas
-Heroku
+* JavaScript
+* React
+* ExpressJS
+* Axios
+* NodeJS
+* MongoDB
+* Atlas
+* Heroku
+
+
+our client is a high-end travel agent
+specializing in winter sports for
+experienced skiers between 35 and 60.
+to increase inbound traffic and build
+excitement for those traveling soon snow
+core is looking to build a pwa which
+will allow users to see:
+
+historical snowfall and receive alerts for new
+snowfall on select ski resorts.
+
+the application should work within
+browsers and have the ability to be
+installed as a pwa on android devices
+
+they've hinted they like the look of
+generic tailwind CSS
+
+any users should be able to select a
+ski resort within the three valleys area
+view historical data and highlight the
+best six week window based on the previous three years data.
+
+view account of users who have favourited
+each ski resort register account
+
+click a link to view the ski ski resort
+map
+
+and see current weather of the ski resort
+
+as a logged in user I should be able to
+favourite one of those ski resorts then
+receive a email at 6pm every day if
+there has been snow that day
+
+reset my password add an account photo
+
+as an admin user I'd like to be able to
+see a list of users
+
+within a user I should be able to see
+which resort they have favourited
+see a total count of all users
+see a total count of all favourites
+
 
 ## Point by point statement of requirements
 ## Use cases
