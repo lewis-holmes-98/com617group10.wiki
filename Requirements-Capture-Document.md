@@ -11,6 +11,23 @@
 * Atlas
 * Heroku
 
+## Requirement Assumptions
+
+### Admin
+* Admin should have ability to view user data (Ex password)
+* Admin should have ability to delete accounts
+* Admin should have ability to modify user data (Picture, name, email, send reset link)
+* Default admin account (super), can then assign user roles (admin, user, etc) 
+* Admins do not need to favourite resorts 
+
+### User
+
+
+
+
+## Requirements 
+
+
 
 our client is a high-end travel agent
 specializing in winter sports for
@@ -64,4 +81,5 @@ see a total count of all favourites
 
 
 ## Use cases
+
 
