@@ -21,14 +21,40 @@
 * Admins do not need to favourite resorts 
 
 
-### Users
-Favourite 
-
 ### Anons
+Should view accounts of other users who have favourited a resort
+
+### Users
+Should have all abilities of anonymous users
+Users should have the ability to favourite/unfavourite resorts
+Be able to modify their own account data (username, password, email, name, picture)
+Be able to close their account (GDPR)
+
+
 
 ### App
+* Delete closed account data
+* Home page
+- Map of Three Valleys
+- Tiles with Images
+- React render different location pages
+
+* Page for each resort
+- Description
+- Weather (Current and past up to three weeks)
+- Show best 6 week window 
+- Ability to favourite
+- Picture
+
+* Add a new resort
+
 
 ### Data / API
+
+* Get three years of weather (did it snow?) and store.
+  - Update 00:00 UTC+0 most recent day. Delete oldest day
+* Get detailed 6 weeks historical data (Temp, UV)
+
 
 
 ## Requirements 
