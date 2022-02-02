@@ -50,6 +50,8 @@ Be able to close their account (GDPR)
 * Add a new resort
 * Sign up / Login / Logout Page
 
+* Send email at 18:00 UTC+0 to account with favourited resort if it has snowed in last 24 hours.
+* Avoid duplicate emails if more than one resort has snow - add it to one email.
 
 ### Data / API
 
