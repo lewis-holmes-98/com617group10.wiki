@@ -20,9 +20,15 @@
 * Default admin account (super), can then assign user roles (admin, user, etc) 
 * Admins do not need to favourite resorts 
 
-### User
 
+### Users
+Favourite 
 
+### Anons
+
+### App
+
+### Data / API
 
 
 ## Requirements 
