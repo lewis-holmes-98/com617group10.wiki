@@ -1,7 +1,7 @@
 ## Requirements overview
 
 ### Technology used
-
+We have identified the following technologies as possible tools to use:
 * JavaScript
 * React
 * ExpressJS
@@ -12,45 +12,56 @@
 * Heroku
 
 ## Requirement Assumptions
+This section contains all requirements identified, including those from the customer and assumptions we have made.
+### Admins
+A default admin account (super) can assign user roles (admin, user, etc).
 
-### Admin
-* Admin should have ability to view user data (Ex password)
-* Admin should have ability to delete accounts
-* Admin should have ability to modify user data (Picture, name, email, send reset link)
-* Default admin account (super), can then assign user roles (admin, user, etc) 
-* Admins do not need to favourite resorts 
+All admins should have the abilities to:
+* View user data (Excluding password);
+* Modify user data (picture, name, email, send reset link);
+* Delete user accounts.
 
+Admins do not need user capabilities like adding a favourite resort.
 
 ### Anons
-Ability to create account
-Should view accounts of other users who have favourited a resort
+An anon is a user who is not signed in to an account.
+
+They should have the ability to:
+* Create an account;
+* View accounts of other users who have favourited a resort.
 
 ### Users
-Should have all abilities of anonymous users
-Users should have the ability to favourite/unfavourite resorts
-Be able to modify their own account data (username, password, email, name, picture)
-Be able to close their account (GDPR)
-Be able opt out of receiving emails 
+A user needs the following abilities:
+* View accounts of other users who have favourited a resort;
+* Favourite/unfavourite resorts;
+* Modify their own account data (username, password, email, name, picture);
+* Close their account, removing their data in the process (GDPR);
+* Opt in and out of receiving emails. 
 
 
 ### App
-* Delete closed account data
-* Home page
-- Map of Three Valleys
-- Tiles with Images
-- React render different location pages
+Requirements relevant to the application function are given in this section.
+#### Delete closed account data
+A user should be able to close their account at any time, permanently removing their data from any databases.   
+This is in accordance to article 17 of the GDPR - the [Right to Erasure](https://gdpr.eu/right-to-be-forgotten/).
+#### Pages
+Implementations of a home page could include:
+- a map of Three Valleys, or;
+- Tiles containing Images of the resorts.
 
-* Page for each resort
-- Description
-- Weather (Current and past up to three weeks)
-- Show best 6 week window 
-- Ability to favourite
-- Picture
+The application could be built using React to render a different page for each resort. These pages may include:
+- A Description;
+- Weather (both current and up to three weeks of prior data);
+- A best 6 week window, determined empirically;
+- An option to add as a favourite;
+- Picture(s).
 
-* Add a new resort
-* Sign up / Login / Logout Page
+Supplementary application pages include "Sign Up", "Login", and" Log out" pages.
 
-* Send email at 18:00 UTC+0 to account with favourited resort if it has snowed in last 24 hours.
+#### Other
+The customer also identified the potential need to add new resorts to the application.
+
+The application should send email at 18:00 UTC+0 to aa ser accountitih favourited resort if it has snowed in last 24 hours.
 * Avoid duplicate emails if more than one resort has snow - add it to one email.
 
 ### Data / API
