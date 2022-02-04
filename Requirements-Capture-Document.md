@@ -1,9 +1,11 @@
-## Requirement Assumptions
-This section contains all requirements identified, including those from the customer and assumptions we have made.
 
 <hr width="35%">
 
-### Users
+## Requirement Assumptions
+This section contains identified requirements for this project. This includes both requirements  
+from the customer, and any assumed requirements.
+
+### Application users
 
 #### Admins
 A default admin account (super) can assign user roles (admin, user, etc).
