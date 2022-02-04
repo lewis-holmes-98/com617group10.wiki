@@ -2,7 +2,7 @@
 Welcome to the Wiki for the COM617 Group 10 project. This is a third-year project   
 for the Solent University module "COM617 - Industrial Consulting Project". 
  
-We are completing the SnowCore project.
+We are completing the [SnowCore project](https://www.youtube.com/watch?v=ChgnNO8P4Fc).
 
 Contributors to the project:
 * [Lewis Holmes](https://github.com/lewis-holmes-98)
