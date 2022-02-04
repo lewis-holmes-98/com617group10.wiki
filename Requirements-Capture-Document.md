@@ -1,6 +1,11 @@
 ## Requirement Assumptions
 This section contains all requirements identified, including those from the customer and assumptions we have made.
-### Admins
+
+<hr width="35%">
+
+### Users
+
+#### Admins
 A default admin account (super) can assign user roles (admin, user, etc).
 
 All admins should have the abilities to:
@@ -8,16 +13,16 @@ All admins should have the abilities to:
 * Modify user data (picture, name, email, send reset link);
 * Delete user accounts.
 
-Admins do not need user capabilities like adding a favourite resort.
+Admins do not need user capabilities such as adding a resort to favourites.
 
-### Anons
+#### Anons
 An anon is a user who is not signed in to an account.
 
 They should have the ability to:
 * Create an account;
 * View accounts of other users who have favourited a resort.
 
-### Users
+#### Users
 A user needs the following abilities:
 * View accounts of other users who have favourited a resort;
 * Favourite/unfavourite resorts;
@@ -25,6 +30,7 @@ A user needs the following abilities:
 * Close their account, removing their data in the process (GDPR);
 * Opt in and out of receiving emails. 
 
+<hr width="35%">
 
 ### App
 Requirements relevant to the application function are given in this section.
@@ -53,6 +59,8 @@ The application should send email at 18:00 UTC+0 to a user account with a favour
 We should avoid duplicate emails if more than one resort has snow; compiling daily information into one email.  
 The application should check for duplicate emails on sign up, and require a secure password.
 
+<hr width="35%">
+
 ### Data / API
 To make an accurate assessment of the best 6 week window we require three years of historical data for each resort.  
 We must first derive what constitutes good skiing weather, but [The Snow Center](https://www.thesnowcentre.com/snowsure/news/what-are-the-perfect-snow-conditions-for-skiing-and-snowboarding) suggests that   
@@ -70,6 +78,8 @@ An dataset of this information might simply include day and snowfall, where snow
 This data should update daily, preferably at 00:00 UTC+0. The last day of data can be removed with each data updates.  
 The customer identified the requirement that the most recent 6 weeks of data must be detailed, including all the  
 relevant information available from the API.
+
+<hr width="35%">
 
 ### Technology
 The following technologies as possible tools to use:
@@ -91,7 +101,8 @@ We have recognised further non-functional application requirements:
 * Data must be timely (within 1 second);
 * The application should use a serverless infrastructure.
 
-***
+<hr width="35%">
+
 ## Customer Brief
 
 > our client is a high-end travel agent  
@@ -119,7 +130,7 @@ _**Any users**_ should be able to:
 * and see current weather of the ski resort.
 
 _**As a logged in user**_ I should be able to:
-*favourite one of those ski resorts,
+* favourite one of those ski resorts,
    * then receive a email at 6pm every day  
    if there has been snow that day;
 * reset my password;
@@ -132,12 +143,15 @@ _**As an admin user**_ I'd like to be able to:
 * see a total count of all users;
 * see a total count of all favourites.
 
+<hr width="35%">
+
 ## Point by point statement of requirements
+
+<hr width="35%">
 
 ## Use cases
 ### Admin
 ### User
 ### Anon
-###
 
 
