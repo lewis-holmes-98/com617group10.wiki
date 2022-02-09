@@ -159,7 +159,7 @@ Following the requirements gathering, the use cases are defined for each user.
 | View User Data | The admin user accesses a user’s page to view their account data. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user data is viewed.  |
 | Modify User Data | The admin user modifies a user’s data. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user’s data is modified. <br /> 4. Confirm the changes. |
 | Delete User | The admin user deletes a user’s account. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The account is selected for deletion. <br /> 4. Confirm the changes.  |
-
+![Admin Use Case Diagram](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/admin_use_case.png?raw=true)
 ### User
 1. View accounts of other users who have favourited a resort;
 1. Favourite/unfavourite resorts;
