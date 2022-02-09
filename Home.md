@@ -10,4 +10,5 @@ Contributors to the project:
 * [Will Tumber](https://github.com/wtumber)
 * [Oscar Shue](https://github.com/oscarshue)
 * [Ryan Crooks](https://github.com/RyanC2000)
+* [Daniel Squirrell](https://github.com/dsquirrell2019)
 
