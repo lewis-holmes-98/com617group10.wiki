@@ -30,7 +30,7 @@ A user needs the following abilities:
 * Favourite/unfavourite resorts;
 * Modify their own account data (username, password, email, name, picture);
 * Close their account, removing their data in the process (GDPR);
-* Opt in and out of receiving emails. 
+* Opt-in and out of receiving emails. 
 
 <hr width="35%">
 
@@ -39,7 +39,7 @@ Requirements relevant to the application function are given in this section.
 
 #### Deleting data pertaining to closed accounts
 A user should be able to close their account at any time, permanently removing their data from any databases.   
-This is in accordance to article 17 of the GDPR - the [Right to Erasure](https://gdpr.eu/right-to-be-forgotten/).
+This is in accordance with article 17 of the GDPR - the [Right to Erasure](https://gdpr.eu/right-to-be-forgotten/).
 
 #### Pages
 Implementations of a home page could include:
@@ -49,7 +49,7 @@ Implementations of a home page could include:
 The application could be built using React to render a different page for each resort. These pages may include:
 - A Description;
 - Weather (both current and up to three weeks of prior data);
-- A best 6 week window, determined empirically;
+- A best 6-week window, determined empirically;
 - An option to add as a favourite;
 - Picture(s).
 
@@ -57,17 +57,17 @@ Supplementary application pages include "Sign Up", "Login", and" Log out" pages.
 
 #### Other app-specific requirements
 The customer also identified the potential need to add new resorts to the application.  
-The application should send email at 18:00 UTC+0 to a user account with a favourited resort if it has snowed in last 24 hours.  
+The application should send an email at 18:00 UTC+0 to a user account with a favourited resort if it has snowed in the last 24 hours.  
 We should avoid duplicate emails if more than one resort has snow; compiling daily information into one email.  
 The application should check for duplicate emails on sign up, and require a secure password.
 
 <hr width="35%">
 
 ### Data / API
-To make an accurate assessment of the best 6 week window we require three years of historical data for each resort.  
+To make an accurate assessment of the best 6-week window we require three years of historical data for each resort.  
 We must first derive what constitutes good skiing weather, but [The Snow Center](https://www.thesnowcentre.com/snowsure/news/what-are-the-perfect-snow-conditions-for-skiing-and-snowboarding) suggests that   
 this can simply be determined by snowfall. If this is the case the data can be superficial to reduce size.   
-An dataset of this information might simply include day and snowfall, where snowfall is a dichotomous value.
+A dataset of this information might simply include day and snowfall, where snowfall is a dichotomous value.
 
 |Day |Snow |
 |---|---|
@@ -77,7 +77,7 @@ An dataset of this information might simply include day and snowfall, where snow
 |...|...|
 
 
-This data should update daily, preferably at 00:00 UTC+0. The last day of data can be removed with each data updates.  
+This data should update daily, preferably at 00:00 UTC+0. The last day of data can be removed with each data update.  
 The customer identified the requirement that the most recent 6 weeks of data must be detailed, including all the  
 relevant information available from the API.
 
@@ -111,7 +111,7 @@ We have recognised further non-functional application requirements:
 > specializing in winter sports   
 > for experienced skiers between 35 and 60.   
 
-To increase inbound traffic and build excitement for those traveling soon SnowCore  
+To increase inbound traffic and build excitement for those travelling soon SnowCore  
 is looking to build a PWA which will allow users to see:
 * Historical snowfall and;
 * Receive alerts for new snowfall on select ski resorts.
@@ -125,7 +125,7 @@ the application should:
 _**Any users**_ should be able to:
 * select a ski resort within the three valleys area,
    * view historical data,   
-   and highlight the best six week window based on the previous three years data;
+   and highlight the best six-week window based on the previous three years data;
 * view account of users who have favourited each ski resort;
 * register an account;
 * click a link to view the ski resort map;
@@ -133,7 +133,7 @@ _**Any users**_ should be able to:
 
 _**As a logged in user**_ I should be able to:
 * favourite one of those ski resorts,
-   * then receive a email at 6pm every day  
+   * then receive an email at 6 pm every day  
    if there has been snow that day;
 * reset my password;
 * add an account photo;
