@@ -28,7 +28,7 @@ They should have the ability to:
 A user needs the following abilities:
 * View accounts of other users who have favourited a resort;
 * Favourite/unfavourite resorts;
-* Modify their own account data (username, password, email, name, picture);
+* Modify their account data (username, password, email, name, picture);
 * Close their account, removing their data in the process (GDPR);
 * Opt-in and out of receiving emails. 
 
@@ -152,8 +152,23 @@ _**As an admin user**_ I'd like to be able to:
 <hr width="35%">
 
 ## Use cases
+Following the requirements gathering, the use cases are defined for each user.
 ### Admin
+| Use Case| Description | Actors | Assumptions | Steps | 
+| --- | --- | --- | --- | --- |
+| View User Data | The admin user accesses a user’s page to view their account data. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user data is viewed.  |
+| Modify User Data | The admin user modifies a user’s data. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user’s data is modified. <br /> 4. Confirm the changes. |
+| Delete User | The admin user deletes a user’s account. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The account is selected for deletion. <br /> 4. Confirm the changes.  |
+
 ### User
+1. View accounts of other users who have favourited a resort;
+1. Favourite/unfavourite resorts;
+1. Modify their own account data (username, password, email, name, picture);
+1. Close their account, removing their data in the process (GDPR);
+1. Opt-in and out of receiving emails.
+
 ### Anon
+1. Create an account.
+1. View accounts of other users who have favourited a resort;
 
 
