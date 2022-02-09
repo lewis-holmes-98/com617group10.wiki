@@ -156,20 +156,28 @@ Following the requirements gathering, the use cases are defined for each user.
 ### Admin
 | Use Case| Description | Actors | Assumptions | Steps | 
 | --- | --- | --- | --- | --- |
-| View User Data | The admin user accesses a user’s page to view their account data. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user data is viewed.  |
-| Modify User Data | The admin user modifies a user’s data. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user’s data is modified. <br /> 4. Confirm the changes. |
-| Delete User | The admin user deletes a user’s account. | Admin | None |  1. The Admin Logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The account is selected for deletion. <br /> 4. Confirm the changes.  |
+| View User Data | The admin user accesses a user’s page to view their account data. | Admin | None |  1. The Admin logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user data is viewed.  |
+| Modify User Data | The admin user modifies a user’s data. | Admin | None |  1. The Admin logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The user’s data is modified. <br /> 4. Confirm the changes. |
+| Delete User | The admin user deletes a user’s account. | Admin | None |  1. The Admin logs in. <br /> 2. Admin navigates to the user's profile. <br /> 3. The account is selected for deletion. <br /> 4. Confirm the changes.  |
 
 ![Admin Use Case Diagram](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/admin_use_case.png?raw=true)
+
 ### User
-1. View accounts of other users who have favourited a resort;
-1. Favourite/unfavourite resorts;
-1. Modify their own account data (username, password, email, name, picture);
-1. Close their account, removing their data in the process (GDPR);
-1. Opt-in and out of receiving emails.
+| Use Case| Description | Actors | Assumptions | Steps | 
+| --- | --- | --- | --- | --- |
+| View Another Account | The user accesses another user’s page who has favourited a resort. | User | Resorts have been favourited |  1. The User Logs in. <br /> 2. The user navigates to the list of resorts. <br /> 3. The user selects a resort. <br /> 4. The user selects another user that has favourited the resort.  |
+| Favourite or Unfavourite | The user favourites or unfavourites resorts. | User | None |  1. The User logs in. <br /> 2. The user navigates to the list of resorts. <br /> 3. The user selects a resort.  <br /> 4. The user favourites or unfavourites the resort. |
+| Modify Account | The user modifies their account data. | User | None |  1. The User Logs in. <br /> 2. The user navigates to their profile. <br /> 3. The account is data is modified. <br /> 4. Confirm the changes.  |
+| Close Account | The user removes their account. | User | None |  1. The User Logs in. <br /> 2. The user navigates to their profile. <br /> 3. The account is selected for deletion. <br /> 4. Confirm the changes.  |
+| Email Reminders | The user opt-in or opt-out of receiving email reminders. | User | None |  1. The User Logs in. <br /> 2. The user navigates to their profile. <br /> 3. The account updates the email reminder control. <br /> 4. Confirm the changes.  |
+
+![UserUse Case Diagram](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/user_use_case.png?raw=true)
 
 ### Anon
-1. Create an account.
-1. View accounts of other users who have favourited a resort;
+| Use Case| Description | Actors | Assumptions | Steps | 
+| --- | --- | --- | --- | --- |
+| Create Account | A new account is created. | Anon | None |  1. Anon navigates to “Create User”. <br /> 2. Anon enters their account details. <br /> 3. Confirm the changes.  |
+| View Another Account | Anon accesses another user’s page who has favourited a resort. | User | Resorts have been favourited |  1. Anon navigates to the list of resorts. <br /> 2. Anon selects a resort. <br /> 3. Anon selects another user that has favourited the resort.  |
 
+![Anon Use Case Diagram](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/anon_use_case.png?raw=true)
 
