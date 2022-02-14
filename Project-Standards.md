@@ -15,7 +15,7 @@ We are going to implement the Google conventions in our code. We decided upon th
 | Parameter names        |One-character parameter names in public methods should be avoided.       | not `x` or `a`  |
 | Local variable names        | Local variable names are written in lowerCamelCase.        | `message` or `totalAmount`  |
 
-The full version is available [here]: https://google.github.io/styleguide/jsguide.html
+The full version is available [here](https://google.github.io/styleguide/jsguide.html)
 ## Git Strategy
 
 The purpose of a Git strategy is to make all Developers aware of the process that code changes should go through before they are committed to the `master` branch. When using a well-defined Git Strategy, no code should be able to enter the `master` branch without first passing all tests and in some cases be manually reviewed. The purpose of the strategy is to ensure broken code is not in the master branch.  
