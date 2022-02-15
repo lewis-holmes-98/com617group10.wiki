@@ -11,3 +11,13 @@ Contributors to the project:
 * [Oscar Shue](https://github.com/oscarshue)
 * [Ryan Crooks](https://github.com/RyanC2000)
 * [Daniel Squirrell](https://github.com/dsquirrell2019)
+
+## Background Research
+Lés 3 Vallées is a located in South-East France, in the French Alps. There are [7 resorts in Lés 3 Vallées](https://www.les3vallees.com/en/live/weather):
+* Courchevel; 
+* Méribel; 
+* Brides-les-bains;
+* Les Menuires;
+* Saint-Martin-de-Belleville;
+* Val Thorens;
+* and Orelle.
