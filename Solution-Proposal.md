@@ -10,7 +10,13 @@
    * Has [historical data](https://www.aerisweather.com/wizard/product/api/options?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcHRpb25zIjp7fSwiZW5kcG9pbnQiOiJjb25kaXRpb25zIiwiYWN0aW9uIjoiaWQiLCJpYXQiOjE2NDQ2MDUwOTJ9.47Kloe6wlaJQMwfF1W7vLLBpSHycruPtNr1_5eihY7E), but potentially not for the correct location. 
    * Has the correct weather data (temp, humidity, weather type).
    * Includes geospatial imagery.
-TODO:
-* [Ambee](https://www.getambee.com/)
 * [OpenWeatherMap](https://openweathermap.org/api)
-* Look into the APIs that other three valley apps use.
+   * 60 calls/minute free.
+   * Current weather (10 minute intervals).
+   * Forecast data available.
+   * historical data available.
+   * **FREE** Developer plan for current weather data and Medium Plan for Historical data [for students.](https://openweathermap.org/price#history)
+      * This only provides us with 1 year of historical data.
+      * 40 year historical data for per location is £7.
+* [Ambee](https://www.getambee.com/)
+   * Free plan only available for 15 days, so unsuitable for this university project.
