@@ -1,6 +1,4 @@
-### Potential Weather APIs
-*lat 45.484, lng 6.484 can be referenced as a location if necessary.*
-
+### Investigating Potential Weather APIs
 * [AccuWeather](https://developer.accuweather.com/?gclid=Cj0KCQiAr5iQBhCsARIsAPcwROM3pVrP2gs8P4VhBI9xpTtYzMArJMxkJ3G0Nl2tMAB_3t7rEvJxRT0aAmn8EALw_wcB)
    * 50 API calls per day, with access the previous 24 hours of data. 
    * This does not meet the current requirements, so using this API will require sourcing the previous 3 years of <br> 
