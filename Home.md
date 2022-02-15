@@ -12,3 +12,17 @@ Contributors to the project:
 * [Ryan Crooks](https://github.com/RyanC2000)
 * [Daniel Squirrell](https://github.com/dsquirrell2019)
 
+
+### Week 4 Video notes
+In sprints so far we should have completed:
+* Background research _(TODO?)_
+* Allocating Roles _(TODO?)_
+
+By the end of this week we should have completed all of sprint 1 tasks ready to present on the **first week of sprint 2**.
+
+#### Sprint 2 Summary
+We will be completing initial proof of concepts and experimenting with rough ideas.
+#### Sprint 3 Summary
+We are expected to create a more structured MVP, completing the PID and Presentation.
+
+The digital project failures video covers some examples of large projects that failed.
