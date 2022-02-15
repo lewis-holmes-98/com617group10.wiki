@@ -1,4 +1,9 @@
-### Investigating Potential Weather APIs
+### Accessing Weather data
+We require two forms of data to meet the project requirements: Current data with high resolution, and historical data <br>  
+at lower resolution. We will retrieve current data using an available Weather API, and explore further options <br>
+when considering historical data.
+
+#### Evaluating Popular Weather APIs
 * [AccuWeather](https://developer.accuweather.com/?gclid=Cj0KCQiAr5iQBhCsARIsAPcwROM3pVrP2gs8P4VhBI9xpTtYzMArJMxkJ3G0Nl2tMAB_3t7rEvJxRT0aAmn8EALw_wcB)
    * 50 API calls per day, with access the previous 24 hours of data. 
    * This does not meet the current requirements, so using this API will require sourcing the previous 3 years of <br> 
@@ -18,3 +23,11 @@
       * 40 year historical data for per location is £7.
 * [Ambee](https://www.getambee.com/)
    * Free plan only available for 15 days, so unsuitable for this university project.
+
+OpenWeatherMap is the best API choice regarding current weather data, but does not satisfy our requirements<br> for historical data. For this reason further investigation is required to identify a suitable data source.
+
+[World Weather Data](https://www.worldweatheronline.com/developer/signup.aspx) may work as a 1-time use solution <br>
+for the bulk download of historical data. [Ekapope Viriyakovithya](https://towardsdatascience.com/obtain-historical-weather-forecast-data-in-csv-format-using-python-5a6c090fc828) Used this API to access 5 years of historical data in 2019.
+
+
+
