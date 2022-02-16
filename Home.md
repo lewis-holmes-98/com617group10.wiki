@@ -22,4 +22,4 @@ Lés 3 Vallées is a located in South-East France, in the French Alps. There are
 * Val Thorens;
 * and Orelle.
 
-![Three Valleys Resort locations](https://github.com/wtumber/ThreeValleysRayShader/blob/master/Locations.png)
+![Three Valleys Resort locations](https://github.com/wtumber/ThreeValleysRayShader/blob/master/Locations2.png)
