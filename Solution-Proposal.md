@@ -6,7 +6,8 @@
 We require two forms of data to meet the project requirements: <br>
 *  Current data with high resolution, and historical data at lower resolution.
 
-We will retrieve current data using an available Weather API, and explore further options when considering historical data.
+We will retrieve current data using an available Weather API<br>
+and explore further options when considering historical data.
 
 #### Evaluating Popular Weather APIs
 * [AccuWeather](https://developer.accuweather.com/?gclid=Cj0KCQiAr5iQBhCsARIsAPcwROM3pVrP2gs8P4VhBI9xpTtYzMArJMxkJ3G0Nl2tMAB_3t7rEvJxRT0aAmn8EALw_wcB)
@@ -33,13 +34,20 @@ We will retrieve current data using an available Weather API, and explore furthe
 [Ekapope Viriyakovithya](https://towardsdatascience.com/obtain-historical-weather-forecast-data-in-csv-format-using-python-5a6c090fc828) Used this API to access 5 years of historical data in 2019.
 
 ### API solution proposal
-Data requirements can be partitioned:
+Data requirements can be partitioned as such:
 1. Historical data for annual ideal condition predictions;
 1. Current/Recent weather data for customer use.
 
-OpenWeatherMap allows us to meet requirement 2, providing us with an API from which we can access current weather data, up to 1 year of historical data, and future forecast data at a rate which will meet our need. To meet requirement 1 we need over 3 years of historical weather data (from 01/03/2019). This data does can be downloaded from a suitable location as a bulk dataset, and hosted elsewhere such as MongoDB Atlas. This historical data can then be supplemented using API data daily.
+OpenWeatherMap allows us to meet requirement 2, providing us with an API<br>
+from which we can access current weather data, up to 1 year of historical data,<br>
+and future forecast data at a rate which will meet our need. To meet requirement 1<br>
+we need over 3 years of historical weather data (from 01/03/2019).<br>
+This data does can be downloaded from a suitable location as a bulk dataset,<br>
+and hosted elsewhere such as MongoDB Atlas. This historical data<br>
+can then be supplemented using API data daily.
 
-Weather data may be queried by using either location names or latitude/longitude coordinates. The following table contains latitude and longitudes which can be used to approximate the resort locations.
+Weather data may be queried by using either location names or lat/longs.<br>
+The following table contains lat/longs which approximate the resort locations.
 
 Name | Latitude | Longitude
 ---|---|---
