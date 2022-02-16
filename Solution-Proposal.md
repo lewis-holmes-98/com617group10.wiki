@@ -29,12 +29,27 @@ We will retrieve current data using an available Weather API, and explore furthe
 * [Ambee](https://www.getambee.com/)
    * Free plan only available for 15 days, so unsuitable for this university project.
 
-
-### Summary
-OpenWeatherMap is the best API choice regarding current weather data, but does not satisfy our requirements<br> for historical data. For this reason further investigation is required to identify a suitable data source.
-
 [World Weather Data](https://www.worldweatheronline.com/developer/signup.aspx) may work as a 1-time use solution for the bulk download of historical data. <br>
 [Ekapope Viriyakovithya](https://towardsdatascience.com/obtain-historical-weather-forecast-data-in-csv-format-using-python-5a6c090fc828) Used this API to access 5 years of historical data in 2019.
+
+### API solution proposal
+Data requirements can be partitioned:
+1. Historical data for annual ideal condition predictions;
+1. Current/Recent weather data for customer use.
+
+OpenWeatherMap allows us to meet requirement 2, providing us with an API from which we can access current weather data, up to 1 year of historical data, and future forecast data at a rate which will meet our need. To meet requirement 1 we need over 3 years of historical weather data (from 01/03/2019). This data does can be downloaded from a suitable location as a bulk dataset, and hosted elsewhere such as MongoDB Atlas. This historical data can then be supplemented using API data daily.
+
+Weather data may be queried by using either location names or latitude/longitude coordinates. The following table contains latitude and longitudes which can be used to approximate the resort locations.
+
+Name | Latitude | Longitude
+---|---|---
+Val Thorens | 6.580011 | 45.298721
+Courchevel | 6.620386 | 45.430893
+Orelle | 6.545390 | 45.207662
+Meribel | 6.565651 | 45.398883
+Les Menuires | 6.537450 | 45.324114
+Brides-les-Bains| 6.566388 | 45.452280 
+Saint-Martin-de-Belleville | 6.50551 | 45.379172
 
 
 ---
