@@ -1,3 +1,7 @@
+## Aspects of the solution proposal
+### PWA?
+### Other Technology?
+
 ### Accessing Weather data
 We require two forms of data to meet the project requirements: <br>
 *  Current data with high resolution, and historical data at lower resolution.
