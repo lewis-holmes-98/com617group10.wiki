@@ -23,3 +23,12 @@ Lés 3 Vallées is a located in South-East France, in the French Alps. There are
 * and Orelle.
 
 ![Three Valleys Resort locations](https://github.com/wtumber/ThreeValleysRayShader/blob/master/Locations2.png)
+
+* UV index
+Index	|Exposure
+--|--
+1-2	|Low
+3-5	|Moderate
+6-7	|High
+8-10	|Very high
+11	|Extreme
