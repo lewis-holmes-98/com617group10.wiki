@@ -24,7 +24,7 @@ Lés 3 Vallées is a located in South-East France, in the French Alps. There are
 
 ![Three Valleys Resort locations](https://github.com/wtumber/ThreeValleysRayShader/blob/master/Locations2.png)
 
-UV index
+## UV index
 Index	|Exposure
 --|--
 1-2	|Low
