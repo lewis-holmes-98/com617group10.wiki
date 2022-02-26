@@ -11,6 +11,7 @@ The API returns data in JSON format, included at the bottom of this page. Each J
 We will perform data processing to extract relevant details **TO BE DETERMINED** and then added to a MongoDB cluster,<br> 
 which will allow us to predict the best 6 week window as instructed in the brief.
 
+#### TODO: discuss WorldWeatherOnline conditions of data usage.
 
 
 ---
@@ -65,36 +66,6 @@ which will allow us to predict the best 6 week window as instructed in the brief
     "FeelsLikeC":"-6",
     "FeelsLikeF":"22",
     "uvIndex":"1"
-    },{
-    "time":"1200",
-    "tempC":"8",
-    "tempF":"46",
-    "windspeedMiles":"2",
-    "windspeedKmph":"3",
-    "winddirDegree":"247",
-    "winddir16Point":"WSW",
-    "weatherCode":"113",
-    "weatherIconUrl":[{"value":"http://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0001_sunny.png"}],
-    "weatherDesc":[{"value":"Sunny"}],
-    "precipMM":"0.0",
-    "precipInches":"0.0",
-    "humidity":"79",
-    "visibility":"10",
-    "visibilityMiles":"6",
-    "pressure":"1029",
-    "pressureInches":"30",
-    "cloudcover":"0",
-    "HeatIndexC":"8",
-    "HeatIndexF":"46",
-    "DewPointC":"4",
-    "DewPointF":"40",
-    "WindChillC":"8",
-    "WindChillF":"46",
-    "WindGustMiles":"3",
-    "WindGustKmph":"5",
-    "FeelsLikeC":"8",
-    "FeelsLikeF":"46",
-    "uvIndex":"3"
-    }
+    },...
 ]}
 ```
