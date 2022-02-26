@@ -4,6 +4,11 @@
 
 Current data will be accessed via the [OpenWeatherMap](https://openweathermap.org/api) API and stored for a detailed 2-week historical data view.
 
+## Current weather data
+1- year historical weather data can be accessed from openweathermap using an [api call](https://openweathermap.org/history) formatted as below:
+"http://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&type=hour&start={start}&end={end}&appid={API key}"
+
+
 ## Historical data
 3 Year of historical weather data for the 7 towns in the three valleys were accessed from [World Weather Online](https://www.worldweatheronline.com/developer/api/historical-weather-api.aspx). <br>
 This data for each location comes in 12 hour intervals (local time), from _16/02/2019_ to _15/02/2022_. <br>
