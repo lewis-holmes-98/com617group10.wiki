@@ -33,6 +33,21 @@ Index	|Exposure
 8-10	|Very high
 11	|Extreme
 
+## How is snow formed?
+Water evaporates from water sources on the Earth's surface from the heat from the sun. The water particles rise up into the atmosphere where they cool due to the lower temperatures higher up in the atmosphere. Because water molecules stick together, they form droplets, eventually forming clouds. Inside the clouds, the droplets stick to microscopic particles in the air such as dust. If the temperature is below zero degrees Celcius then the water droplets form ice crystals that grow around the microscopic particles. The ice crystals continue to grow outwards as more water droplets come into contact with them and form snowflakes. Eventually, the snowflakes become too heavy and fall to the ground.
+
+### Dry Snow
+
+Considered the perfect type of snow for skiing. The temperature needs to be well below zero degrees Celcius.
+
+### Wet Snow
+
+When the temperature is around zero or slightly positive, we experience wet snowfalls. It is wet because it contains some liquid water. 
+
+### Slush
+
+When the temperatures are between one and three degrees Celcius, slush snow falls. Left alone can easily transform into ice sheets if temperatures drop.
+
 ## What makes good snow for skiing and snowboarding?
 There are several classifications of snowfall that persons conducting snowsports should be aware of. One of the major parts of becoming a more proficient skier is the ability to handle a variety of conditions as the experience can be altered by the level of snowfall. We will cover some of the most common snow conditions. 
 
