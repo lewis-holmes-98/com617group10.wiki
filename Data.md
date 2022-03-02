@@ -30,7 +30,20 @@ which will allow us to predict the best 6 week window as instructed in the brief
     "visibilityMiles":"6",
     }
 ]}
+
+{
+"date":"2019-02-16",
+"avgtempC":"3",
+"totalSnow_cm":"0.0",
+"sunHour":"10.7",
+"uvIndex":"2",
+"averageWindspeedMiles":"6",
+"averageVisibilityMiles":"6",
+    
+]}
 ```
+
+
 
 
 ---
