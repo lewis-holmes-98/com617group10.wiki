@@ -21,21 +21,13 @@ which will allow us to predict the best 6 week window as instructed in the brief
 ```js
 {
 "date":"2019-02-16",
-"astronomy":[{
-    "sunrise":"07:35 AM",
-    "sunset":"06:02 PM",
-    }],
 "avgtempC":"3",
 "totalSnow_cm":"0.0",
 "sunHour":"10.7",
 "uvIndex":"2",
 "hourly":[{
     "windspeedMiles":"6",
-    "weatherDesc":[{"value":"Clear"}],
-    "precipMM":"0.0",
     "visibilityMiles":"6",
-    "WindChillC":"-6",
-    "uvIndex":"1"
     }
 ]}
 ```
