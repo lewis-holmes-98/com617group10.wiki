@@ -43,7 +43,7 @@ which will allow us to predict the best 6 week window as instructed in the brief
     "WindChillC":"-6",
     "FeelsLikeC":"-6",
     "uvIndex":"1"
-    },...
+    }
 ]}
 ```
 
