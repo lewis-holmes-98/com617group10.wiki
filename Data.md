@@ -33,7 +33,6 @@ which will allow us to predict the best 6 week window as instructed in the brief
 "uvIndex":"2",
 "hourly":[{
     "windspeedMiles":"6",
-    "winddirDegree":"128",
     "winddir16Point":"SE",
     "weatherDesc":[{"value":"Clear"}],
     "precipMM":"0.0",
