@@ -18,6 +18,37 @@ which will allow us to predict the best 6 week window as instructed in the brief
 
 #### TODO: discuss WorldWeatherOnline conditions of data usage.
 
+```js
+{
+{
+"date":"2019-02-16",
+"astronomy":[{
+    "sunrise":"07:35 AM",
+    "sunset":"06:02 PM",
+    }],
+"maxtempC":"8",
+"mintempC":"-3",
+"avgtempC":"3",
+"totalSnow_cm":"0.0",
+"sunHour":"10.7",
+"uvIndex":"2",
+"hourly":[{
+    "windspeedMiles":"6",
+    "winddirDegree":"128",
+    "winddir16Point":"SE",
+    "weatherDesc":[{"value":"Clear"}],
+    "precipMM":"0.0",
+    "humidity":"49",
+    "visibility":"10",
+    "visibilityMiles":"6",
+    "cloudcover":"0",
+    "WindChillC":"-6",
+    "FeelsLikeC":"-6",
+    "uvIndex":"1"
+    },...
+]}
+```
+
 
 ---
 ### Example JSON entry
