@@ -25,8 +25,6 @@ which will allow us to predict the best 6 week window as instructed in the brief
     "sunrise":"07:35 AM",
     "sunset":"06:02 PM",
     }],
-"maxtempC":"8",
-"mintempC":"-3",
 "avgtempC":"3",
 "totalSnow_cm":"0.0",
 "sunHour":"10.7",
