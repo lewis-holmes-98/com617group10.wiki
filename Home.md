@@ -89,5 +89,9 @@ Crud snow is among the worst snow types, it is the by-product of skiers skiing o
 
 The system will not consider this type of snow.
 
+##Best Temperature
+
+-6.7 to -1.1 C
+
 
 
