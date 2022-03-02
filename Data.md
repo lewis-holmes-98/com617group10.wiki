@@ -20,7 +20,6 @@ which will allow us to predict the best 6 week window as instructed in the brief
 
 ```js
 {
-{
 "date":"2019-02-16",
 "astronomy":[{
     "sunrise":"07:35 AM",
