@@ -36,7 +36,6 @@ which will allow us to predict the best 6 week window as instructed in the brief
     "winddir16Point":"SE",
     "weatherDesc":[{"value":"Clear"}],
     "precipMM":"0.0",
-    "humidity":"49",
     "visibilityMiles":"6",
     "cloudcover":"0",
     "WindChillC":"-6",
