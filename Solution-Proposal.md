@@ -67,5 +67,11 @@ Saint-Martin-de-Belleville | 6.50551 | 45.379172
 
 ---
 
+## WireFrames
 
-
+### Interactive Map
+![Map](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/Map.PNG?raw=true)
+### Generic Resort Page
+![Resort ](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/Resort%20Page.PNG?raw=true)
+### Toolbar/Navigation Pane
+![Toolbar](https://github.com/lewis-holmes-98/com617group10/blob/dev/documentation/images/Toolbar.PNG?raw=true)
