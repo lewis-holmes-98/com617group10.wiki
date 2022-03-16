@@ -39,7 +39,7 @@ Each requirement has been assigned a priority in accordance with the scale below
 | SC-014    | A new user shall be able to register an account.  | Pri  |  |
 | SC-015    | A logged-in user shall be able to reset their password.  | Pri  |  |
 | SC-016    | A logged-in user shall be able to add an account photo.  | Pri  |  |
-| SC-017    | A logged-in user shall be able to close their account at any time, removing their data in the process (GDPR). | Pri  | This is in accordance with article 17 of the GDPR - the Right to Erasure. |
+| SC-017    | A logged-in user shall be able to close their account at any time, removing their data in the process (GDPR). | Pri  | This is in accordance with article 17 of the GDPR - the [Right to Erasure](https://gdpr.eu/right-to-be-forgotten/). |
 | SC-018    | The application shall be delivered with a default administrator account.   | Pri  |  |
 | SC-019    | An administrator shall be able to view a list of all users.  | Pri  |  |
 | SC-020    | An administrator shall be able to view a list of resorts a user has favourited.  | Pri  |  |
