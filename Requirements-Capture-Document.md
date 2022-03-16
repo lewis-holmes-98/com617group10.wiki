@@ -1,4 +1,72 @@
 
+---
+
+## Introduction
+
+### Description
+
+This section contains the identified requirements for the SnowCore project. This includes both requirements from the customer, and any assumed or decomposed requirements. Additional detail is provided for requirements, where required, to clarify meaning and scope. 
+
+### Prioritisation
+Each requirement has been assigned a priority in accordance with the scale below:
+
+| Pri        | Description |
+| :----:     | :---        |
+| H    | Requirement is mandatory for system functionality.  |
+| M    | Requirement is important for system functionality, and without it the system will be degraded, but still functional.  |
+| L    | Requirement is desirable; however, it is not necessary for system functionality. A ‘nice-to-have’.  |
+
+---
+
+## Functional Requirements
+
+
+| ID        | Requirement Text | Priority | Additional Detail |
+| :----:    | :---             | :----:   | :---              |
+| SC-001    | The application shall support ski resorts within the Three Valleys area. | Pri  |  |
+| SC-002    | Snowfall data shall be scraped or pulled from an API.  | Pri  |  |
+| SC-003    | The application shall work within desktop browsers. | Pri  |  |
+| SC-004    | Any user shall be able to view the historical snowfall data for a selected ski resort. | Pri  |  |
+| SC-005    | A recommended 6-week skiing period for a selected resort will be highlighted to the user based upon 3-years of previous data. | Pri  |  |
+| SC-006    | Any user shall be able to click a link to view a piste map for a selected ski resort. | Pri  |  |
+| SC-007    | Any user shall be able to view the current weather of a ski resort. | Pri  |  |
+| SC-008    | A logged-in user shall be able to favourite a ski resort to receive fresh snow updates.  | Pri  |  |
+| SC-009    | Fresh snow alerts shall be emailed to users at 18:00 each day, if there has been fresh snowfall that day.  | Pri  | Where multiple ski resorts experience snow, all snow reports will be compiled into a single email.  |
+| SC-010    | A logged-in user shall be able to unfavourite a ski resort.  | Pri  |  |
+| SC-011    | A user shall be able to opt-in and opt-out of receiving emails. | Pri  |  |
+| SC-012    | Any user shall be able to view a count of users who have favourited a ski resort.  | Pri  |  |
+| SC-013    | Any user shall be able to view the accounts of users who have favourited a resort. | Pri  |  |
+| SC-014    | A new user shall be able to register an account.  | Pri  |  |
+| SC-015    | A logged-in user shall be able to reset their password.  | Pri  |  |
+| SC-016    | A logged-in user shall be able to add an account photo.  | Pri  |  |
+| SC-017    | A logged-in user shall be able to close their account at any time, removing their data in the process (GDPR). | Pri  | This is in accordance with article 17 of the GDPR - the Right to Erasure. |
+| SC-018    | The application shall be delivered with a default administrator account.   | Pri  |  |
+| SC-019    | An administrator shall be able to view a list of all users.  | Pri  |  |
+| SC-020    | An administrator shall be able to view a list of resorts a user has favourited.  | Pri  |  |
+| SC-021    | An administrator shall be able to view a total count of users.  | Pri  |  |
+| SC-022    | An administrator shall be able to view a total count of favourites.  | Pri  |  |
+| SC-023    | An administrator shall be able to delete user accounts. | Pri  |  |
+| SC-024    | An administrator shall be able to assign user roles.  | Pri  | ‘User’, ‘Administrator’.  |
+| SC-025    | An administrator shall be able to modify user data, including image, name, and email. | Pri  |  |
+
+
+---
+
+## Non-Functional Requirements
+
+
+| ID        | Requirement Text | Priority | Additional Detail |
+| :----:    | :---             | :----:   | :---              |
+| SC-026    | The application will have the ability to be installed as a PWA on Android devices. | Pri  |  |
+| SC-027    | The application should incorporate Tailwind CSS.  | Pri  |  |
+| SC-028    | The application should use a serverless infrastructure.  | Pri  |  |
+| SC-029    | Password security measures will be used… | Pri  |  |
+| SC-030    | Duplicate email sign-ups disallowed… | Pri  |  |
+| SC-031    | Data must be timely (within 1 second) | Pri  |  |
+
+---
+
+
 <hr width="35%">
 
 ## Requirement Assumptions
