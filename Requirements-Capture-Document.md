@@ -23,7 +23,7 @@ Each requirement has been assigned a priority in accordance with the scale below
 
 | ID        | Requirement Text | Priority | Additional Detail |
 | :----:    | :---             | :----:   | :---              |
-| SC-001    | The application shall support ski resorts within the Three Valleys area. | Pri  |  |
+| SC-001    | The application shall support ski resorts within the Three Valleys area. | Pri  | Three Valleys required for minimum viable product, with potential to extend to further resorts |
 | SC-002    | Snowfall data shall be scraped or pulled from an API.  | Pri  |  |
 | SC-003    | The application shall work within desktop browsers. | Pri  |  |
 | SC-004    | Any user shall be able to view the historical snowfall data for a selected ski resort. | Pri  |  |
