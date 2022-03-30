@@ -1,3 +1,16 @@
+## Data Processes
+### Calling from the OpenWeatherMap API.
+
+### Reading
+Read data for each resort and determine the best 6-week window based on score.
+
+### Updating
+Schedule a workflow to update the historical data with the midday data at midnight. This will involve calculating new average values for the dayofyear and then determining score. As this is only performed once daily it should not be overly intensive. The process involves reimplementing the score algorithm, retrieving current day data and updating it. 
+
+We can implement certain biases here, such as adding a bias to recent updated data as compared to the historical values.
+
+
+
 ## Current Data
 
 **TBC**
